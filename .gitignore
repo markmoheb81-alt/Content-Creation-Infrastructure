@@ -1,0 +1,52 @@
+# ===== ملفات بايثون =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ===== ملفات الإعدادات السرية =====
+# عمرك ما تحط مفاتيح أو باسوردات في المخزن ده
+.env
+.env.*
+secrets.json
+*.key
+
+# ===== موديلات الذكاء الاصطناعي (ملفات ضخمة) =====
+# نزّلها لوحدها، متحطهاش في المخزن
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+models/
+checkpoints/
+
+# ===== مدخلات ومخرجات القوالب =====
+# شغلك الخاص مش محتاج يترفع
+Workflows/input/
+Workflows/output/
+
+# ===== ملفات الميديا الكبيرة =====
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+
+# ===== النظام =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== المحررات =====
+.vscode/
+.idea/
+*.swp
